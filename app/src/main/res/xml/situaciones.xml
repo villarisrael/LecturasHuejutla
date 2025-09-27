@@ -1,0 +1,177 @@
+<DATA>
+	<ROW>
+		<Clave> </Clave>
+		<Situacion> </Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave> </Clave>
+		<Situacion> </Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+
+	<ROW>
+		<Clave> </Clave>
+		<Situacion> </Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>A</Clave>
+		<Situacion>Casa cerrada</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>B</Clave>
+		<Situacion>Numeros ilegibles</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>C</Clave>
+		<Situacion>Medidor trabado</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>D</Clave>
+		<Situacion>SERVICIO CANCELADO</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>E</Clave>
+		<Situacion>Retiraron el medidor</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>F</Clave>
+		<Situacion>Casa deshabitada</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>G</Clave>
+		<Situacion>Medidor descompuesto</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>H</Clave>
+		<Situacion>Medidor al reves</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Hidrómetro</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>I</Clave>
+		<Situacion>Toma no localizada</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>J</Clave>
+		<Situacion>Servicio suspendido</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>K</Clave>
+		<Situacion>Fuera de ruta</Situacion>
+		<Algoritmo>12</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>L</Clave>
+		<Situacion>Toma no instalada</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>M</Clave>
+		<Situacion>Tipo de usuario no corresponde</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>N</Clave>
+		<Situacion>No corresponde Nº de medidor</Situacion>
+		<Algoritmo>12</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>O</Clave>
+		<Situacion>Se cambio medidor</Situacion>
+		<Algoritmo>10</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>P</Clave>
+		<Situacion>No se tomo la lectura</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>Q</Clave>
+		<Situacion>Se nego el usuario</Situacion>
+		<Algoritmo>4</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>R</Clave>
+		<Situacion>Lectura Disparada</Situacion>
+		<Algoritmo>5</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>S</Clave>
+		<Situacion>Lectura promediada</Situacion>
+		<Algoritmo>1</Algoritmo>
+		<Tipo>Medición</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>T</Clave>
+		<Situacion>SIN MEDIDOR</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>U</Clave>
+		<Situacion>BAJA</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+
+	<ROW>
+		<Clave>V</Clave>
+		<Situacion>SIN SERVICIO</Situacion>
+		<Algoritmo>3</Algoritmo>
+		<Tipo>Padrón</Tipo>
+	</ROW>
+</DATA>

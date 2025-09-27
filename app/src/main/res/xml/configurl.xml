@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration>
+    <URLSettings>
+        <URL>http://192.168.0.82</URL>
+    </URLSettings>
+    <Timeout>60</Timeout>
+    <RetryPolicy>
+        <MaxRetries>3</MaxRetries>
+        <RetryInterval>5</RetryInterval>
+    </RetryPolicy>
+    <Lecturista>
+        2
+    </Lecturista>
+</Configuration>

@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">TelefonoMov</string>
+    <string name="lectura_2">Lectura</string>
+    <string name="ULectura_1">Ultima Lectura</string>
+    <string name="Consumo_1">Consumo</string>
+    <string name="AdeudoA_1">Adeudo Anterior</string>
+
+    <string name="Cuenta_1">Cuenta</string>
+    <string name="Cliente_1">Cliente</string>
+    <string name="Calle_1">Calle</string>
+    <string name="Colonia_1">Colonia</string>
+    <string name="Tcontrato_1">Tipo de contrato</string>
+    <string name="Lectura_1">Lectura</string>
+
+    <string name="Localizacion_1">Localización</string>
+    <string name="Ruta_1">Ruta</string>
+    <string name="Numero_1">Número interior</string>
+    <string name="Numero_2">Número exterior</string>
+    <string name="Medidor_1">Medidor</string>
+    <string name="Giro_1">Giro</string>
+
+    <string name="BotonSiguiente">Siguiente</string>
+    <string name="tv1">Primer Activity</string>
+    <string name="BotonAnterior">Anterior</string>
+    <string name="BotonAnteriorV">Anterior Vacio</string>
+    <string name="BotonSiguienteV">Siguiente Vacio</string>
+    <string name="tv2">Segundo Activity</string>
+
+    <!-- string de impresoras y bluetooth-->
+    <string name="impresora">impresora</string>
+    <string name="bluetooth">Bluetooth</string>
+    <!-- termina string de impresoras y bluetooth-->
+
+    <string name="lectura">Lectura</string>
+    <string name="ultima_lect">
+
+        Ultima Lectura
+    </string>
+
+    <string name="consumo">
+
+        Consumo
+    </string>
+    <string name="adeudo_ante">
+
+        Adeudo anterior
+    </string>
+    <!-- strings.xml -->
+    <string name="anomalia">
+
+        Anomalia
+    </string>
+    <!-- strings.xml -->
+    <string name="some_id" />
+
+    <string name="title_paired_devices">Impresoras Emparejadas</string>
+
+</resources>

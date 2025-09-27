@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#f7dc6f</color>
+    <color name="green">#2ecc71</color>
+    <color name="azuln">#597685</color>
+    <color name="azulc">#81A1B7</color>
+    <color name="azulv">#A8DBF5</color>
+    <color name="azulvo">#658094</color>
+
+    <color name="verde">#51a90c</color>
+    <color name="verdec">#579758</color>
+    <color name="rojo">#aa1416</color>
+    <color name="rojoo">#621421</color>
+    <color name="rojoc">#e74345</color>
+    <color name="girsc">#E3E3E3</color>
+
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+</resources>
